@@ -10,6 +10,4 @@ on-github).
 echo "Hello Mona!"
 ```
 ## Image test
-< img src="https://
-  octodex.github.com/images/yaktocat.png" 
-  alt="Image of Yaktocat">
+<img src="https://octodex.github.com/images/yaktocat.png" alt="Image of Yaktocat">
