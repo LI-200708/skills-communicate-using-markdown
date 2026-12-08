@@ -9,5 +9,7 @@ on-github).
 ```bash
 echo "Hello Mona!"
 ```
-# Image test
-< img src="https://octodex.github.com/images/yaktocat.png" alt="Image of Yaktocat">
+## Image test
+< img src="https://
+  octodex.github.com/images/yaktocat.png" 
+  alt="Image of Yaktocat">
